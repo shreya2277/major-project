@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1f2937 #0b1220;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #0b1220;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #1f2937;
+  border-radius: 9999px;
+}
+
+body {
+  @apply bg-background text-slate-100 font-sans min-h-screen antialiased;
+}
+
+a {
+  @apply text-primary;
+}
+
+.gradient-card {
+  background: radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.25), transparent 25%),
+    radial-gradient(circle at 80% 0%, rgba(168, 85, 247, 0.2), transparent 35%),
+    radial-gradient(circle at 50% 60%, rgba(59, 130, 246, 0.2), transparent 30%),
+    linear-gradient(135deg, #0f172a, #0b1220 55%, #0f172a);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  box-shadow: 0 24px 80px -40px rgba(56, 189, 248, 0.45);
+}

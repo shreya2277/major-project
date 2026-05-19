@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Node
+node_modules/
+
+# Data files
+data/
+*.wav
+*.csv
+*.avi
+*.mp4
+*.npy
+*.npz
+
+# Tools/binaries
+tools/
+*.exe
+*.dll
+*.pyd
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+**/data/
+**/tools/
+**/venv/
+**/node_modules/
+**/*.wav
+**/*.txt

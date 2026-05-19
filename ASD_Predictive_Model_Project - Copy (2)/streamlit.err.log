@@ -1,0 +1,2 @@
+C:\Users\SHREYA AGGARWAL\Desktop\major project2\ASD_Predictive_Model_Project - Copy (2)\audio_predict_app.py:51: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  features.append(float(np.nan_to_num(tempo)))

@@ -1,0 +1,15 @@
+name: attention_monitor
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - opencv
+  - numpy
+  - scipy
+  - tensorflow
+  - pip
+  - pip:
+    - mediapipe==0.10.0
+    - PyAudio==0.2.13
+    - playsound==1.3.0 
